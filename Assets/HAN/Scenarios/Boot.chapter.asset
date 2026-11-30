@@ -44,9 +44,25 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - half-1
+      - "\u6A02\u4F69"
+      - "\u958B\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - half-1.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/HAN/Scenarios/HAN.xls:Character
     type: 1
-    textLength: 166
+    textLength: 186
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 15040c28af0178846976de06f728a665, type: 3}
   - rows:
@@ -72,9 +88,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - bg-3
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 1.75
+      - 
+      - bg-3.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - bg-2
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - bg-2.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/HAN/Scenarios/HAN.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 144
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 15040c28af0178846976de06f728a665, type: 3}
   - rows:
