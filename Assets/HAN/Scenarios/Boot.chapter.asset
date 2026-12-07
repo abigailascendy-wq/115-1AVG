@@ -57,12 +57,20 @@ MonoBehaviour:
       - 
       - 
       - half-1.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/head-2
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/HAN/Scenarios/HAN.xls:Character
     type: 1
-    textLength: 186
+    textLength: 197
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 15040c28af0178846976de06f728a665, type: 3}
   - rows:

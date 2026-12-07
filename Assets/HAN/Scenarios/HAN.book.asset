@@ -52,7 +52,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u4F60\u597D"
+      - "\u54C8\u56C9~\u5927\u5BB6\u65E9\u5440!"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -82,7 +82,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u521D\u6B21\u898B\u9762!"
+      - "\u4ECA\u5929\u5929\u6C23\u771F\u4E0D\u932F!"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -105,7 +105,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u5148\u81EA\u6211\u4ECB\u7D39\u4E00\u4E0B\u5427!"
+      - "\u4E0D\u904E\u597D\u50CF\u5C11\u4E86\u751A\u9EBC~"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -118,7 +118,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/HAN/Scenarios/HAN.xls:Start
     type: 1
-    textLength: 138
+    textLength: 147
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 15040c28af0178846976de06f728a665, type: 3}
     entityIndexTbl: 
@@ -165,12 +165,20 @@ MonoBehaviour:
       - 
       - 
       - half-1.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/head-2
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/HAN/Scenarios/HAN.xls:Character
     type: 1
-    textLength: 186
+    textLength: 197
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 15040c28af0178846976de06f728a665, type: 3}
   - rows:
@@ -586,7 +594,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u4F60\u597D"
+      - "\u54C8\u56C9~\u5927\u5BB6\u65E9\u5440!"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -616,7 +624,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u521D\u6B21\u898B\u9762!"
+      - "\u4ECA\u5929\u5929\u6C23\u771F\u4E0D\u932F!"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -639,7 +647,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u5148\u81EA\u6211\u4ECB\u7D39\u4E00\u4E0B\u5427!"
+      - "\u4E0D\u904E\u597D\u50CF\u5C11\u4E86\u751A\u9EBC~"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -658,6 +666,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/HAN/Scenarios/HAN.xls:Start
     type: 1
-    textLength: 138
+    textLength: 147
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 15040c28af0178846976de06f728a665, type: 3}
