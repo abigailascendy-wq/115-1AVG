@@ -28431,7 +28431,7 @@ MonoBehaviour:
   allowAllSkip: 0
   unscaledTime: 0
   fadeTextures:
-  - texture: {fileID: 2800000, guid: 8f62cb37df305ee4991cfd6ab31ebac3, type: 3}
+  - texture: {fileID: 2800000, guid: 750978895a806974ea6e34eb6b0e780b, type: 3}
     videoPath: 
     fadeInTime: 1
     duration: 2
@@ -28458,7 +28458,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 8f62cb37df305ee4991cfd6ab31ebac3, type: 3}
+  m_Texture: {fileID: 2800000, guid: 750978895a806974ea6e34eb6b0e780b, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
