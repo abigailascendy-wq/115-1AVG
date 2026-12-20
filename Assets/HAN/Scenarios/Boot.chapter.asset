@@ -141,9 +141,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - CG01
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - CG
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/HAN/Scenarios/HAN.xls:Texture
     type: 1
-    textLength: 169
+    textLength: 180
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 15040c28af0178846976de06f728a665, type: 3}
   - rows:
